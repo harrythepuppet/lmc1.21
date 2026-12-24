@@ -1,0 +1,159 @@
+#Play screen animations at all (on you and on other players).
+enabled = true
+#Put away whatever is in the hands while an animation that asks for it plays.
+hide_held_items = true
+#Animate your own player too (seen in F5 / third person). Your paper doll in the inventory never animates.
+animate_self = true
+#Privacy: tell the server which kind of screen you have open, so players around you see the animation.
+#Off = nobody else sees it (you still see yourself in F5).
+send_my_screen = true
+#Player Animation Library layer priority. Spell casting (42) and combat attacks (2000) of other mods stay above us,
+#held-item poses (1-4) stay below. Needs a restart.
+# Default: 20
+# Range: 0 ~ 100000
+layer_priority = 20
+#Seconds without any input (no screen open) before the "afk" rule plays (sits down to meditate). 0 = never.
+#Other players only learn "afk", nothing about what you pressed.
+# Default: 120
+# Range: 0 ~ 3600
+afk_seconds = 120
+#How long after the last keystroke in the chat box the writing animation keeps going (the "typing" state).
+#Chat open without typing: the player thinks (hand on the chin); typing: the player talks with their hands.
+# Default: 1.0
+# Range: 0.2 ~ 10.0
+typing_seconds = 1.0
+#Floating "Z" letters above the head of a player who is paused or away (AFK). Pixel textures: assets/wayd/textures/item/prop/zzz_0..3.png.
+afk_z = false
+#Draw the props of the animations in the hands: the recipe / quest book, the paper map, the hammer, the real item of a station action.
+#Off = the same movements with empty hands.
+show_props = true
+
+#Chest and anvil animations.
+[effects]
+	#The chest lid follows the player's hands (lifted by them when the chest opens, brought down by them when it closes).
+	#Off = the vanilla lid, and the player just leans over the block.
+	chest_lid_follows_hands = true
+	#How far the torso leans over the open chest, in degrees, about the hips (the legs stay vertical; nearer than 1 block the feet and the body stay where they are).
+	#From 1 block away the right foot also steps toward the chest (the back foot stays planted); below ~30 the hands stay at the rim.
+	# Default: 38
+	# Range: 0 ~ 40
+	chest_lean_degrees = 38
+	#From 1 block away or more the right foot takes a short step toward the chest (and back when it closes).
+	#Off = both feet stay where they are; from farther away the hands may stop short of the lid.
+	chest_step = true
+	#Anvil action: the hammer in the right hand. Off = the same blows with an empty hand.
+	anvil_hammer = true
+	#Anvil action: the real item is drawn lying on the anvil while the player works it.
+	anvil_item_on_top = true
+	#Anvil action: sparks on every hammer blow.
+	anvil_sparks = true
+	#Anvil action: the anvil sound on every hammer blow (everybody around hears it, in sync with the animation).
+	anvil_sound = true
+	#Anvil action: a short flash on the item when the work is done.
+	anvil_flash = true
+
+#The mirror: while any screen is open, a small window shows your own player with the animation playing (only on your screen;
+#nothing extra is sent or spawned). It never covers the slots of the open container: it moves to the free side, or shrinks.
+#Move and resize it with "Edit mirror position" in the mod's config screen (or type /wayd config).
+[mirror]
+	#Show the mirror.
+	mirror_enabled = false
+	#Height of the mirror window, in percent of the screen height (it gets smaller by itself when there is no room).
+	# Default: 30
+	# Range: 10 ~ 60
+	size_percent = 30
+	#Corner of the screen the mirror is placed from.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	anchor = "TOP_LEFT"
+	#Distance from that corner, sideways, in GUI pixels.
+	# Default: 6
+	# Range: 0 ~ 4000
+	offset_x = 6
+	#Distance from that corner, up or down, in GUI pixels.
+	# Default: 6
+	# Range: 0 ~ 4000
+	offset_y = 6
+	#Which side of you the mirror shows: FRONT, THREE_QUARTER or SIDE.
+	#Allowed Values: FRONT, THREE_QUARTER, SIDE
+	angle = "THREE_QUARTER"
+	#TRANSPARENT = only your player, DARK_PANEL = on a dark panel.
+	#Allowed Values: TRANSPARENT, DARK_PANEL
+	background = "TRANSPARENT"
+	#Only show the mirror while one of the animations plays (a screen without an animation shows no mirror).
+	only_when_animating = false
+
+#The voice mouth. Needs the Simple Voice Chat mod (without it nothing here does anything): every player's mouth, painted into
+#the face of their skin, one pixel tall and centred, moves with their voice: closed (a darker line), small, large; a loud voice
+#parts the lips of the large mouth a little more (half a pixel at most). Worked out on YOUR computer from the voice you hear (and
+#from your own microphone for yourself): nothing is sent, the server needs nothing, and these options are how YOU see everybody's mouth.
+[mouth]
+	#Show the voice mouth (off by default). The talking gestures (voice_gestures) do not need it.
+	mouth_enabled = true
+	#How the mouth is shown. OVERLAY (default): your skins are never changed; a silent player shows the skin's own face exactly
+	#as drawn, and while talking only the opening is drawn over the skin's own mouth (found on each skin by itself; where none is found clearly,
+	#the usual place moved by offset_x / offset_y). PAINTED: the look before 0.1.4, a copy of the skin with its own mouth erased and ours painted
+	#in (a closed darker line when silent).
+	#Allowed Values: OVERLAY, PAINTED
+	mouth_mode = "OVERLAY"
+	#Players who are not talking show the closed mouth (the darker line). Off = no mouth until they talk.
+	mouth_closed_visible = false
+	#The closed line is each skin's own colour around the mouth, made this much darker (0 = the skin colour, 1 = near black).
+	# Default: 0.38
+	# Range: 0.0 ~ 1.0
+	closed_darkness = 0.38
+	#One fixed colour for everybody's closed line instead (hex, like 854D2A). Empty = from each skin.
+	#A resource pack can also repaint assets/wayd/textures/mouth/closed.png (white: it is multiplied by the line's colour).
+	closed_color = ""
+	#The opening: BAR = plain black. TEETH = a white row (teeth) with a dark line under it.
+	#Textures: assets/wayd/textures/mouth/bar.png and teeth.png.
+	#Allowed Values: BAR, TEETH
+	style = "TEETH"
+	#A voice louder than normal talk parts the lips of the open mouth a little, smoothly: only the dark inside gets taller,
+	#the teeth and the edges are pushed up and down by the same amount. Off = the mouth is always exactly one pixel tall.
+	lips_part = true
+	#How far the lips part at the very loudest, in skin pixels, up and down together (0.5 = a quarter pixel each way).
+	# Default: 0.5
+	# Range: 0.0 ~ 0.5
+	lips_max = 0.5
+	#Move the mouth sideways, in skin pixels (positive = to the right as you look at the face).
+	# Default: 0
+	# Range: -3 ~ 3
+	offset_x = 0
+	#Move the mouth one row up (-1) or down (1). 0 = the row the vanilla skins have their mouth on.
+	#It always stays whole inside the face: never above the row under the eyes, never past the chin.
+	# Default: 0
+	# Range: -1 ~ 1
+	offset_y = 0
+	#How easily the mouth opens wide: 1 = normal, 2 = a quiet voice already opens it wide, 0.5 = only a loud voice does.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	sensitivity = 1.0
+	#Loudness (0 to 1) below which the mouth stays closed (background noise).
+	# Default: 0.05
+	# Range: 0.0 ~ 0.9
+	threshold = 0.05
+	#Show your own mouth in the mirror too.
+	mouth_self_in_mirror = true
+	#While a player talks (Simple Voice Chat) with no other animation of this mod playing, their body talks too: the chat's
+	#"talking with your hands" gestures, small, a little wider the louder the voice, holding whatever is in the hands, easing out shortly after
+	#they stop. They pause during combat (a blow taken or dealt in the last 5 seconds, a hostile mob after the player) and actions (swinging,
+	#mining, bow / shield / eating, sprinting, swimming, flying, riding, sleeping, climbing, sneaking, another mod's animation) and come back a
+	#second after. Like the mouth it is worked out on YOUR computer from the voice you hear, for everybody you see. A screen animation always
+	#wins; first person hands never change.
+	voice_gestures = true
+
+#One switch per screen category (from the wayd_mappings files).
+[categories]
+	inventory = true
+	container = true
+	crafting = true
+	furnace = true
+	map = true
+	recipes = true
+	quests = true
+	pause = true
+	chat = true
+	afk = true
+	anvil = true
+	smithing = true
+	grindstone = true

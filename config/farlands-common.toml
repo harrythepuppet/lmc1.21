@@ -1,0 +1,15 @@
+#Used only when a DEDICATED SERVER creates a new world.
+#In single player, use the toggles on the world creation screen.
+[newServerWorlds]
+	#Generate the Far Lands
+	farLands = false
+	#Blocks from world spawn to the Far Lands
+	# Default: 12550821
+	# Range: 16 ~ 30000000
+	farLandsRadius = 12550821
+	#Set a world border around spawn
+	worldBorder = false
+	#Blocks from world spawn to the world border
+	# Default: 29999984
+	# Range: 16 ~ 29999984
+	worldBorderRadius = 29999984

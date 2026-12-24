@@ -1,0 +1,83 @@
+[soul_fire]
+	#Damage per hit while standing in soul fire (vanilla fire deals 1).
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	contactDamage = 2.0
+	#Damage per second while burning with soul flames (vanilla burning deals 1).
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	burnDamage = 2.0
+	#How long an entity keeps burning after touching soul fire.
+	# Default: 8
+	# Range: 1 ~ 600
+	burnSeconds = 8
+	#Soul fire damage ignores the Fireproof enchantment from Extra Enchantments.
+	ignoresFireproof = true
+	#Vanilla soul fire (on soul sand / soil) also burns entities with blue soul flames and double damage.
+	vanillaSoulFireIsSoulFire = true
+
+[pendorite_fire]
+	#Length of the random negative effect from touching pendorite fire.
+	# Default: 30
+	# Range: 1 ~ 3600
+	curseSeconds = 30
+	#Length of the random positive effect from a lit pendorite campfire.
+	# Default: 10
+	# Range: 1 ~ 3600
+	campfireEffectSeconds = 10
+	#After a blessing, how long before the same mob or player can get another one.
+	# Default: 60
+	# Range: 0 ~ 36000
+	campfireCooldownSeconds = 60
+	#Ticks for a lava cauldron over pendorite fire to turn into dragon's breath (24000 = 1 Minecraft day).
+	# Default: 96000
+	# Range: > 20
+	cauldronInfusionTicks = 96000
+
+[cannon]
+	#Stops Amendments' hand throwing of charges (items in #charredcannon:no_hand_throwing). Use the cannon instead.
+	disableHandThrowing = true
+	#Speed of charges shot by the Charred Cannon (Amendments' hand throw is 1.1).
+	# Default: 2.2
+	# Range: 0.1 ~ 10.0
+	shotSpeed = 2.2
+	# Default: 1.0
+	# Range: 0.0 ~ 30.0
+	inaccuracy = 1.0
+	#Speed of charges shot by dispensers.
+	# Default: 1.1
+	# Range: 0.1 ~ 10.0
+	dispenserShotSpeed = 1.1
+	#Explosion power of a fire charge landing (TNT is 4).
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fireChargeExplosionPower = 1.0
+	fireChargeExplosionBreaksBlocks = true
+	#Share of the fire a fire charge would normally light that is kept (0.5 = half as much fire).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	fireChargeFireShare = 0.5
+	#Radius of pendorite fire spread by a pendorite fire charge.
+	# Default: 2.0
+	# Range: 0.0 ~ 8.0
+	pendoriteChargeFireRadius = 2.0
+	#Chance for each free spot in that radius to catch pendorite fire.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	pendoriteChargeFireChance = 0.6
+	#How far in front of the player's body a wind charge blast goes off (blocks).
+	# Default: 0.8
+	# Range: 0.0 ~ 3.0
+	windBlastOffset = 0.8
+	#Speed the wind charge blast gives the player, away from where they aim. Their fall speed is
+	#cleared first, so the push is always the same (a thrown wind charge at your feet is roughly 1.0).
+	# Default: 1.15
+	# Range: 0.0 ~ 4.0
+	windBlastStrength = 1.15
+
+[undead_horses]
+	#Skeleton and zombie horses burn in daylight unless they wear horse armor.
+	burnInDaylight = true
+	canWearHorseArmor = true
+	#Feeding an untamed skeleton or zombie horse an enchanted golden apple tames it.
+	enchantedGoldenAppleTames = true

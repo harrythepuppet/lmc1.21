@@ -1,0 +1,14 @@
+{
+  "fox_correction": true,
+  "horse_slot": true,
+  "horse_banners": true,
+  "boat_banners": true,
+  "minecart_banners": false,
+  "strider_banners": true,
+  "happy_ghast_banners": true,
+  "alternate_happy_ghast_banners": false,
+  "hanging_banners": true,
+  "villager_banners": true,
+  "elytra_capes": true,
+  "errors": true
+}

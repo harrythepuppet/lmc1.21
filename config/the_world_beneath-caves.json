@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 11,
+  "cavernFloorY": -50,
+  "islandSpacing": 1344,
+  "islandRadius": 368,
+  "cavernHeightScale": 0.91875,
+  "regionWeight": 3,
+  "biomes": [
+    {
+      "biome": "rusted_depths",
+      "enabled": true,
+      "minimumY": -59,
+      "maximumY": -12,
+      "referenceHalfHeight": 13.5,
+      "depthMin": 0.25,
+      "depthMax": 1.5,
+      "surfaceBiomes": [
+        "minecraft:desert",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna"
+      ]
+    },
+    {
+      "biome": "overgrowth_grotto",
+      "enabled": true,
+      "minimumY": -59,
+      "maximumY": -12,
+      "referenceHalfHeight": 19.0,
+      "depthMin": 0.25,
+      "depthMax": 0.9,
+      "surfaceBiomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:mangrove_swamp"
+      ]
+    },
+    {
+      "biome": "golden_meadows",
+      "enabled": true,
+      "minimumY": 8,
+      "maximumY": 47,
+      "referenceHalfHeight": 19.0,
+      "depthMin": 0.25,
+      "depthMax": 0.85,
+      "surfaceBiomes": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains"
+      ]
+    },
+    {
+      "biome": "salt_caves",
+      "enabled": true,
+      "minimumY": -59,
+      "maximumY": -12,
+      "referenceHalfHeight": 19.0,
+      "depthMin": 0.25,
+      "depthMax": 0.9,
+      "surfaceBiomes": []
+    },
+    {
+      "biome": "mushroom_underfields",
+      "enabled": true,
+      "minimumY": -59,
+      "maximumY": -12,
+      "referenceHalfHeight": 19.0,
+      "depthMin": 0.25,
+      "depthMax": 1.5,
+      "surfaceBiomes": [
+        "minecraft:mushroom_fields",
+        "minecraft:ocean",
+        "minecraft:deep_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:deep_lukewarm_ocean",
+        "minecraft:warm_ocean"
+      ]
+    },
+    {
+      "biome": "larva_hive",
+      "enabled": true,
+      "minimumY": 8,
+      "maximumY": 30,
+      "referenceHalfHeight": 19.0,
+      "depthMin": 0.2,
+      "depthMax": 1.5,
+      "surfaceBiomes": []
+    }
+  ]
+}

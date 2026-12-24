@@ -1,0 +1,34 @@
+[mining_fatigue]
+	#Seconds of block-placing cooldown per Mining Fatigue level, started each time a block is placed.
+	#Level I = 1x, II = 2x, III = 3x ... 0 turns the feature off.
+	# Default: 5.0
+	# Range: 0.0 ~ 3600.0
+	placeCooldownSecondsPerLevel = 5.0
+	#Whether the placing cooldown also applies in Creative mode.
+	placeCooldownInCreative = false
+
+[dungeon_guard]
+	#How long each Mining Fatigue pulse from an active Dungeon Guard lasts, in seconds.
+	# Default: 15
+	# Range: 1 ~ 3600
+	effectDurationSeconds = 15
+	#How often an active Dungeon Guard pulses, in ticks (20 = once per second).
+	# Default: 20
+	# Range: 1 ~ 1200
+	pulseIntervalTicks = 20
+	#Whether Dungeon Guards give Mining Fatigue to players in Creative mode.
+	affectsCreative = false
+	#Whether only Creative players can arm a hollow Dungeon Guard with a key.
+	armingRequiresCreative = true
+	#How long an unlocked Dungeon Guard takes to fade away (bottom to top) before it disappears
+	#and drops its item, in ticks (20 = 1 second).
+	# Default: 40
+	# Range: 1 ~ 1200
+	fadeOutTicks = 40
+
+[totem]
+	#Cooldown after a Totem of Undying saves a player, in minutes.
+	#While it runs, totems don't work for that player. Kept through relogging and death.
+	# Default: 25
+	# Range: 1 ~ 50000
+	cooldownMinutes = 25

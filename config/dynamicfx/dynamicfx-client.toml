@@ -1,0 +1,188 @@
+#General DynamicFX options
+[General]
+	#Check online for a newer DynamicFX version and display update information when available
+	"Online Version Check" = true
+	#Show DynamicFX diagnostics on the F3 debug screen; does not enable developer or file logging
+	"F3 Debug Logging" = false
+
+#DynamicFX sound processing and acoustics
+[Sound]
+
+	#Startup sound options
+	[Sound.Startup]
+		#Play one random entry from the Startup Sound List when Minecraft reaches the main menu
+		"Play Random Sound On Startup" = true
+		#Sound resource locations eligible for random playback at the main menu
+		"Startup Sound List" = ["minecraft:entity.experience_orb.pickup", "minecraft:entity.chicken.egg", "minecraft:ambient.underwater.exit", "minecraft:block.note_block.chime"]
+
+	#Sound processing options
+	[Sound.Processing]
+
+		#General sound processing options
+		[Sound.Processing.General]
+			#Enable DynamicFX reverb and environmental filtering; automatically bypassed when Sound Physics Remastered is installed
+			"Enable Enhanced Sounds" = true
+			#Enable OpenAL HRTF processing for spatial headphone audio; applied only while DFX owns the enhanced acoustic path
+			"Enable HRTF Processing" = false
+			#Number of OpenAL streaming sound channels available to the sound engine; DFX leaves this unchanged when Sound Physics Remastered is installed
+			# Default: 10
+			# Range: 8 ~ 16
+			"Streaming Sound Count" = 10
+			#Minimum ticks between repeated plays of sounds marked as culled; 0 disables culling
+			# Default: 20
+			# Range: 0 ~ 6000
+			"Sound Culling Interval" = 20
+			#Number of worker threads used for sound-effect calculations. Set to 0 to use DFX's default of 2 worker threads.
+			# Default: 0
+			# Range: 0 ~ 8
+			"Background Workers" = 0
+			#Per-sound rules for culling, blocking, and volume scaling
+			"Individual Sound Configuration" = ["minecraft:entity.sheep.ambient cull", "minecraft:entity.chicken.ambient cull", "minecraft:entity.cow.ambient cull", "minecraft:entity.pig.ambient cull", "minecraft:entity.llama.ambient cull", "minecraft:entity.wither.spawn cull 10", "minecraft:entity.wither.death cull 10", "minecraft:entity.ender_dragon.death cull 10"]
+
+		#DFX sound occlusion options; Sound Physics Remastered uses its own occlusion settings when installed
+		[Sound.Processing.Occlusion]
+			#Muffle sounds when blocks obstruct the path between the sound and listener
+			"Enable Sound Occlusion" = true
+			#Apply sound occlusion to weather sounds
+			"Occlude Weather Sounds" = true
+			#Apply sound occlusion to jukebox and record sounds
+			"Occlude Record Sounds" = false
+
+	#Player interaction sound options
+	[Sound."Interaction Sounds"]
+		#Play interaction sounds for supported workstation blocks
+		"Enable Workstation Sounds" = true
+		#Play a sound when the local player crafts an item
+		"Enable Crafting Sounds" = true
+		#Play a sound when the local player takes a smelted result
+		"Enable Smelting Sounds" = true
+		#Play a sound when the local player drops an item
+		"Enable Throw Item Sounds" = true
+		#Play a sound when the local player gets into bed
+		"Enable Bed Sounds" = true
+
+#DynamicFX ambient and environmental sound
+[Ambient]
+
+	#Options for controlling biome sounds
+	[Ambient.Biome]
+		#Override the Overworld sea level used by ambient rules; 0 uses the world's default sea level
+		# Default: 0
+		# Range: 0 ~ 256
+		"Overworld Sea Level Override" = 0
+		#Dimension IDs where biome ambient sounds are disabled
+		"Dimension Blacklist" = []
+
+	#Ambient and environmental sound options
+	[Ambient.Sounds]
+		#Master volume scale for biome ambient sounds
+		# Default: 100
+		# Range: 0 ~ 100
+		"Biome Sound Volume" = 100
+		#Master volume scale for spot sounds
+		# Default: 100
+		# Range: 0 ~ 100
+		"Spot Sound Volume" = 100
+		#Replace vanilla campfire crackle with the DynamicFX campfire sound
+		"Replace Campfire Sounds" = true
+		#Replace the vanilla underwater-entry sound with DynamicFX sounds
+		"Replace Underwater Entry Sounds" = true
+		#Replace vanilla lava ambience and pops with DynamicFX sounds
+		"Replace Lava Sounds" = true
+		#Replace vanilla wolf ambient, growl, pant, shake, and whine sounds with the DynamicFX variants. Distant wolf spot ambience is unaffected.
+		"Replace Wolf Sounds" = true
+		#Allow ambient sounds flagged as scary, such as underground monster growls.
+		"Allow Scary Sounds" = true
+
+	#Weather sound options
+	[Ambient.Weather]
+		#Master volume scale for DynamicFX rain and thunder replacement sounds.
+		# Default: 100
+		# Range: 0 ~ 100
+		"Weather Volume" = 100
+		#Replace vanilla thunder with DynamicFX thunder sounds
+		"Replace Thunder Sounds" = true
+		#Replace vanilla rain with DynamicFX rain sounds
+		"Replace Rain Sounds" = true
+
+	#Waterfall sound options
+	[Ambient.Waterfalls]
+		#Detect nearby waterfalls and play looping waterfall sounds
+		"Enable Waterfall Sounds" = true
+		#Master volume scale for waterfall sounds
+		# Default: 100
+		# Range: 0 ~ 100
+		"Waterfall Volume" = 50
+		#Apply sound occlusion to waterfall sounds
+		"Occlude Waterfall Sounds" = true
+
+#DynamicFX environmental, entity, and footstep effects
+[Effects]
+
+	#Footstep sounds, footprint particles, and related sound accents
+	[Effects.Footsteps]
+		#Replace vanilla footstep sounds with DynamicFX surface-aware footsteps
+		"Enable Footstep Sound Effects" = true
+		#Master volume scale for footstep sounds and standard footstep accents
+		# Default: 40
+		# Range: 0 ~ 100
+		"Footstep Volume Scale" = 40
+		#Enable footprint particles, including wet footprints on eligible surfaces
+		"Enable Footprint Particles" = false
+		#Use the slower player footstep cadence intended for first-person movement
+		"First Person Cadence" = false
+		#Generate player footsteps using a quadruped cadence
+		"Footsteps as Quadruped" = false
+		#Visual footprint shape used for players
+		#Allowed Values: SHOE, SQUARE, HORSESHOE, BIRD, PAW, SQUARE_SOLID, LOWRES_SQUARE
+		"Player Footprint Style" = "SHOE"
+		#Add armor movement accents to footstep sounds
+		"Enable Armor Accents" = true
+		#Controls the volume of armor movement sounds. Lower values make them quieter.
+		# Default: 15
+		# Range: 0 ~ 100
+		"Armor Accent Volume Scale" = 15
+		#Occasionally add floor squeaks while walking on wooden planks, slabs, and stairs
+		"Enable Floor Squeaks" = true
+		#Add wet footstep sound accents on rain-soaked, waterlogged, and watery surfaces.
+		"Enable Wet Surface Accents" = true
+		#Additional volume scale for wet surface accents, multiplied by Footstep Volume Scale
+		# Default: 50
+		# Range: 0 ~ 100
+		"Wet Surface Volume Scale" = 50
+
+	#Options for entity and player effect generation
+	[Effects."Entity Effects"]
+		#Maximum distance in blocks for processing nearby entity effects
+		# Default: 24
+		# Range: 16 ~ 64
+		"Effect Range" = 24
+		#Show visible breath in cold regions and underwater
+		"Show Breath Effect" = false
+		#Suppress Creeper block step and landing sounds while leaving Creeper-specific sounds untouched
+		"Really Silent Creepers" = false
+		#Play a breath sound shortly after landing from a qualifying fall
+		"Enable Jump Breath Sound Effect" = true
+		#Minimum vertical distance travelled while airborne, in blocks, required before the jump breath sound can play on landing
+		# Default: 3
+		# Range: 1 ~ 16
+		"Jump Breath Minimum Vertical Distance" = 3
+		#Play equip/change sounds when held items change
+		"Enable Toolbar Sound Effects" = true
+		#Master volume scale for toolbar item sounds
+		# Default: 35
+		# Range: 0 ~ 100
+		"Toolbar Volume Scale" = 35
+		#Play bow, crossbow, and shield use sounds
+		"Enable Bow Sound Effects" = true
+		#Play item swing sounds for unobstructed swings
+		"Enable Item Swing Sound Effects" = true
+
+	#Environmental visual effects
+	[Effects."Environmental Effects"]
+		#Show subtle airborne dust motes while underground in enclosed natural dimensions. Lush Caves are excluded.
+		"Enable Cave Dust" = false
+		#Cave dust density as a percentage of the intended default; 100 is the normal density
+		# Default: 70
+		# Range: 0 ~ 200
+		"Cave Dust Density" = 70

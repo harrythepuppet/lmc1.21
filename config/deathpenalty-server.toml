@@ -1,0 +1,12 @@
+#Percent of gear that drops on death.
+#Gear = every item with durability (anywhere in the inventory) plus anything in the armor and offhand slots.
+#0 = keep all of it, 100 = drop all of it.
+# Default: 50.0
+# Range: 0.0 ~ 100.0
+gearDropPercent = 50.0
+#Percent of all other occupied slots that drop on death. The slots are picked at random
+#and the whole stack in a picked slot drops.
+#0 = keep all of it, 100 = drop all of it.
+# Default: 50.0
+# Range: 0.0 ~ 100.0
+otherDropPercent = 50.0

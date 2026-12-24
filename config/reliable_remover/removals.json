@@ -1,0 +1,159 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "amendments:dragon_charge"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "ancestral:climbing_pick",
+            "ancestral:echo_arrow",
+            "ancestral:echo_bell",
+            "ancestral:echo_fragment",
+            "ancestral:height_gauge",
+            "ancestral:mirror_shield",
+            "ancestral:returnal_shield",
+            "ancestral:soul_charge"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "bosses_delight:obsidian_heart_knife",
+            "bosses_delight:void_thorn_knife"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "bosses_of_mass_destruction:earthdive_spear"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "dimensional_tears:dimensional_tears_bucket"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "eclipticseasons:autumn_greenhouse_core",
+            "eclipticseasons:autumn_greenhouse_essence",
+            "eclipticseasons:bamboo_wind_chimes",
+            "eclipticseasons:block_in_wooden_grate_block",
+            "eclipticseasons:calendar",
+            "eclipticseasons:dehumidifier",
+            "eclipticseasons:greenhouse_core_container",
+            "eclipticseasons:growth_detector",
+            "eclipticseasons:humidity_tank",
+            "eclipticseasons:hygrometer",
+            "eclipticseasons:ice_wand",
+            "eclipticseasons:paper_wind_chimes",
+            "eclipticseasons:pinwheel_blue",
+            "eclipticseasons:pinwheel_lime",
+            "eclipticseasons:salt_wand",
+            "eclipticseasons:seasonal_prayer_scroll",
+            "eclipticseasons:spring_greenhouse_core",
+            "eclipticseasons:spring_greenhouse_essence",
+            "eclipticseasons:summer_greenhouse_core",
+            "eclipticseasons:summer_greenhouse_essence",
+            "eclipticseasons:winter_greenhouse_core",
+            "eclipticseasons:winter_greenhouse_essence"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "ends_delight:dragon_egg_shell_knife",
+            "ends_delight:dragon_tooth_knife",
+            "ends_delight:end_stone_knife",
+            "ends_delight:purpur_knife"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "fight_club:diamond_dagger",
+            "fight_club:gold_dagger",
+            "fight_club:iron_dagger",
+            "fight_club:netherite_dagger"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "infernalexp:glowlight_campfire"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "minecraft:copper_nugget",
+            "minecraft:suspicious_stew"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "naturalist:desert_scorpion_spawn_egg",
+            "naturalist:jungle_scorpion_spawn_egg",
+            "naturalist:scorpion",
+            "naturalist:scorpion_poison_gland",
+            "naturalist:snail",
+            "naturalist:snail_eggs",
+            "naturalist:snail_shell",
+            "naturalist:snail_spawn_egg"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "netherdescent:arisian_bookshelf",
+            "netherdescent:arisian_crafting_table",
+            "netherdescent:embur_bookshelf",
+            "netherdescent:embur_crafting_table",
+            "netherdescent:pendorite_horse_armor",
+            "netherdescent:pendorite_wolf_armor",
+            "netherdescent:sythian_bookshelf",
+            "netherdescent:sythian_crafting_table",
+            "netherdescent:wailing_bookshelf",
+            "netherdescent:wailing_crafting_table"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "spawn:stickbug_spawn_egg",
+            "spawn:suspicious_stick"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "spelunkery:flint_hammer_and_chisel",
+            "spelunkery:magnetic_compass",
+            "spelunkery:obsidian_hammer_and_chisel"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "takesapillage:clay_golem_spawn_egg"
+        ]
+    },
+    {
+        "action": "remove",
+        "items": [
+            "wild_wheat:lightbulb"
+        ]
+    },
+    {
+        "action": "remove_potion",
+        "effects": [
+            "naturalist:antivenom"
+        ]
+    }
+]

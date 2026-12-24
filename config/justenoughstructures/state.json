@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "spin": true,
+  "markers": true,
+  "ground": true,
+  "maximised": false,
+  "details": false,
+  "rarest_first": false,
+  "hide_pack_tools": false,
+  "command_only": false,
+  "chest_loot_in_viewers": "both",
+  "favourites": [
+    "minecraft:village_desert"
+  ]
+}

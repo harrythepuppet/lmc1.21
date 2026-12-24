@@ -1,0 +1,27 @@
+#Experience levels consumed for each gate journey. Set to 0 to disable the XP cost.
+# Default: 0
+# Range: > 0
+travelXpCost = 0
+#Additional XP levels charged per block traveled. Set to 0.0 to disable distance pricing.
+#Example: 0.001 adds one level per 1,000 blocks. Fractional totals are rounded down.
+# Default: 0.0
+# Range: 0.0 ~ 1.7976931348623157E308
+xpCostPerDistance = 0.0
+#Namespaced item ID or #item_tag consumed for each gate journey. Leave blank to disable.
+#Examples: minecraft:echo_shard or #c:gems
+travelItem = ""
+#Base number of configured items consumed for each journey. Set to 0 for distance-only pricing.
+# Default: 1
+# Range: 0 ~ 64
+travelItemCount = 1
+#Additional configured items charged per block traveled. Set to 0.0 to disable distance pricing.
+#Example: 0.001 adds one item per 1,000 blocks. Fractional totals are rounded down.
+# Default: 0.0
+# Range: 0.0 ~ 1.7976931348623157E308
+itemCostPerDistance = 0.0
+#Whether non-player entities may travel through Echo Gates.
+allowEntityTravel = true
+#Whether gate coordinates are shown and searchable in the destination screen.
+showCoordinates = true
+#Whether destinations in other dimensions are available.
+allowCrossDimensionTravel = true

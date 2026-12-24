@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"firststeps:flint_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:straw"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:canvas"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:flint"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:flint_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mbf:banner_thread"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tnts_harder_beds:cloth"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tnts_harder_beds:white_mattress"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

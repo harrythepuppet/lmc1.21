@@ -1,0 +1,44 @@
+[bedroom]
+	#Whether a bed has to stand in a sealed room to be used.
+	#The room can be built out of any blocks. Air, blocks you can walk through (torches, flowers, signs...),
+	#open doors/trapdoors/fence gates and beds count as the inside; every other block counts as a wall.
+	#Blocks in the tag #tnts_harder_beds:room_gaps always count as holes.
+	requireRoom = true
+	#The smallest floor area (number of block columns) allowed for bedrooms
+	# Default: 9
+	# Range: 1 ~ 4096
+	minRoomSize = 9
+	#The largest floor area (number of block columns) allowed for bedrooms
+	# Default: 81
+	# Range: 1 ~ 4096
+	maxRoomSize = 81
+	#The smallest inside height allowed for bedrooms (blocks of air from the lowest to the highest inside block)
+	# Default: 3
+	# Range: 1 ~ 64
+	minCeilingHeight = 3
+	#The largest inside height allowed for bedrooms
+	# Default: 6
+	# Range: 1 ~ 64
+	maxCeilingHeight = 6
+	#Whether every block inside the room needs enough block light (torches, lanterns...) that monsters can't spawn there.
+	#Sky light doesn't count, so daylight through windows won't do.
+	requireLitRoom = true
+
+[sleep_charms]
+	#If a block from the tag #tnts_harder_beds:sleep_charms (Naturalist's Bear Plush by default) is within
+	#this many blocks of the bed, the room and light rules are ignored. Vanilla rules (night, monsters nearby) still apply.
+	#0 disables sleep charms.
+	# Default: 3
+	# Range: 0 ~ 16
+	sleepCharmRadius = 3
+
+[generated_beds]
+	#Whether beds that came with world generation (villages, igloos, ...) can set a player's respawn point.
+	#Any bed only sets the respawn point after the player has slept through the night in it.
+	#Only beds placed by a player (or any placer) after this mod was installed count as placed.
+	generatedBedsSetSpawn = false
+
+[sun_burning]
+	#Mobs that catch fire in daylight like zombies do. Entity ids ("minecraft:creeper") or entity tags ("#namespace:tag").
+	#A helmet protects them, as it does zombies.
+	burnInDaylight = ["minecraft:creeper"]

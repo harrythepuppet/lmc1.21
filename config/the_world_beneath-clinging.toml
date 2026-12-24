@@ -1,0 +1,11 @@
+#Food exhaustion per active game tick; 4 exhaustion spends one saturation/food point.
+[clinging]
+	# Default: 0.04
+	# Range: 0.0 ~ 4.0
+	level1ExhaustionPerTick = 0.04
+	# Default: 0.02
+	# Range: 0.0 ~ 4.0
+	level2ExhaustionPerTick = 0.02
+	# Default: 0.01
+	# Range: 0.0 ~ 4.0
+	level3ExhaustionPerTick = 0.01

@@ -1,0 +1,216 @@
+#SpectraFX client settings.
+#These options only affect this client, they are never sent to a server.
+#Removes the direction dependent brightness multiplier from block faces.
+[noshading]
+	#Enable No Directional Shading.
+	#When ON, every block face uses the same directional brightness multiplier (1.0) instead of the
+	#vanilla up/down/north/south/east/west table (1.0 / 0.8 / 0.6 / 0.5). This removes the dark
+	#sides and bottoms of blocks for a flat, cartoon look.
+	#Sky light, block light, ambient occlusion and block colours are NOT changed.
+	enableNoDirectionalShading = false
+	#Disable directional shading on terrain and blocks.
+	noShadingBlocks = true
+	#Disable directional shading on entities and mobs.
+	noShadingEntities = true
+	#Disable directional shading on clouds.
+	noShadingClouds = true
+
+#Screen space rim light: a single full screen pass that brightens the visible silhouettes of blocks,
+#terrain, entities and the third person player. It costs one post processing pass per frame, no extra
+#geometry, so large bases and many chunks stay cheap.
+[rimlight]
+	#Enable RimLight.
+	#Draws a subtle outline around everything that stands out against the scene. Works with vanilla
+	#renderer and with Sodium, because it runs on the finished frame instead of on block models.
+	enableRimLight = false
+	#RimLight Intensity.
+	#How much the edge highlight is brightened. 0.0 turns the effect off, values above 1.0 are very
+	#strong, 0.2 - 0.5 is the intended subtle look.
+	# Default: 0.1
+	# Range: 0.0 ~ 2.0
+	rimLightIntensity = 0.05113636329770088
+	#RimLight Width.
+	#Radius of the edge detection kernel in pixels. 1.0 - 2.0 gives a thin crisp contour, larger
+	#values give a softer, thicker glow.
+	# Default: 4.0
+	# Range: 0.5 ~ 6.0
+	rimLightWidth = 1.0
+	#RimLight Color.
+	#Base colour of the edge highlight as #RRGGBB, for example #BFE8FF for the default cool white.
+	#With Color Blend above 0 the rim takes on the colour of the surface it lights.
+	rimLightColor = "#FFFFFF"
+	#RimLight Color Blend.
+	#How strongly the rim light takes on the colour of the block, foliage or entity it lights.
+	#0.0 = always the fixed RimLight Color, 1.0 = fully tinted by the surface colour. Around 0.6
+	#keeps the highlight readable while still blending in with the scene.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	rimLightColorBlend = 0.8
+	#RimLight Depth Sensitivity.
+	#How sensitive the edge detection is to depth changes. 0.0 only reacts to large depth steps,
+	#1.0 reacts to the smallest ones and can light up grazing slopes. 0.5 is the balanced default.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	rimLightDepthSensitivity = 0.5
+	#RimLight Max Distance.
+	#Blocks beyond this distance from the camera get no rim light. Depth precision collapses far
+	#away, which made distant terrain light up everywhere; 0 disables the limit.
+	# Default: 60.0
+	# Range: 0.0 ~ 512.0
+	rimLightMaxDistance = 16.0
+
+#RimLight block filters.
+#Excluded blocks never get a rim light: their chunk mesh is remapped onto a marker layer whose
+#pixels the shader drops. One entry per block in the form "blockId|excluded". The special entry
+#"minecraft:water" excludes the whole translucent layer (water, stained glass, slime blocks).
+[rimlight_filters]
+	#Excluded Blocks.
+	#Default entries cover the vanilla foliage, plant, glass and water families that would
+	#only produce visual noise. Add or remove entries through the in-game block picker.
+	rimLightBlocks = ["minecraft:iron_bars|excluded", "minecraft:chain|excluded", "minecraft:hopper|excluded", "minecraft:tripwire|excluded", "minecraft:tripwire_hook|excluded", "minecraft:water|excluded"]
+	#Marks leaves so their pixels never get a rim light.
+	excludeLeaves = true
+	#Marks cutout grass and plants so their pixels never get a rim light.
+	excludeGrassPlants = false
+	#Marks water so its pixels never get a rim light.
+	excludeWater = true
+	#Marks glass so its pixels never get a rim light.
+	excludeGlass = false
+	#Marks translucent surfaces so their pixels never get a rim light.
+	excludeTransparentBlocks = true
+	#Exclude Clouds.
+	#Keeps the rim light off the clouds, both through an alpha marker and through the world
+	#position check for renderers that bypass the clouds RenderType (Sodium).
+	excludeClouds = false
+	#RimLight Width Attenuation.
+	#How strongly the rim gets thinner with distance. Far objects cover fewer pixels, so a
+	#constant pixel width looks too thick there. 0.0 keeps the width constant, 1.0 scales it
+	#down to a quarter of the base width at 32 blocks distance.
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	rimLightWidthAttenuation = 0.8
+
+#ColoredLight: coloured light sources.
+#The light of every configured source is propagated through the world in voxels (one level per
+#block, blocked by solid blocks) and then applied to the frame, so a torch lights the surfaces
+#around it in its own colour, walls cast a real shadow and grass is lit like everything else.
+#It does not touch the vanilla light engine or the chunk meshes.
+[coloredlight]
+	#Enable ColoredLight.
+	#Draws coloured light around configured light sources. The glow fades out with distance and
+	#does not pass through walls.
+	enableColoredLight = true
+	#ColoredLight Intensity.
+	#Strength of the coloured glow. 0.0 turns the effect off, 1.0 is the balanced default and
+	#values above 1.5 look deliberately stylized.
+	# Default: 0.7
+	# Range: 0.0 ~ 2.0
+	coloredLightIntensity = 0.7
+	#ColoredLight Global Strength.
+	#Global physical radius/pool size multiplier for light sources (0.1 - 3.0).
+	# Default: 1.0
+	# Range: 0.1 ~ 3.0
+	coloredLightStrength = 1.0
+	#ColoredLight Render Distance.
+	#How far from the player in blocks colored light is rendered (8 - 64 blocks).
+	# Default: 42.5
+	# Range: 8.0 ~ 64.0
+	coloredLightRadius = 64.0
+	#ColoredLight Quality.
+	#How much of the light propagation is rebuilt per tick, i.e. how quickly a placed or broken
+	#light source shows up. LOW finishes a rebuild in more ticks but costs least per tick,
+	#MEDIUM is the balanced default, HIGH answers fastest and costs the most.
+	#Allowed Values: LOW, MEDIUM, HIGH
+	coloredLightQuality = "MEDIUM"
+	#Include fire blocks as warm orange-yellow light sources.
+	coloredLightFire = true
+	#Include lava as a stronger orange-red light source.
+	coloredLightLava = true
+	#Include soul fire as a blue-cyan light source.
+	coloredLightSoulFire = true
+	#Include lit redstone torches as red light sources.
+	coloredLightRedstone = true
+	#Custom light sources, one entry per block in the form "blockId|#RRGGBB|strength",
+	#for example "minecraft:amethyst_block|#B080FF|1.0". Custom entries override the built-in
+	#glow of the same block; strength is a multiplier on top of the colour (0.05 - 3.0).
+	coloredLightCustom = []
+	#Enable dynamic colored light emitted by items and blocks held in player's hands.
+	enableHeldLight = true
+	#Held light brightness multiplier (0.0 - 2.5).
+	# Default: 0.7
+	# Range: 0.0 ~ 2.5
+	heldLightIntensity = 0.7
+	#Held light radius/range multiplier (0.2 - 2.0).
+	# Default: 0.5
+	# Range: 0.2 ~ 2.0
+	heldLightRadius = 0.5
+
+#ColorGrade: fullscreen color grading (ported from COLORFX).
+#A single post processing pass over the finished frame, before the GUI is drawn.
+#Percent based values keep the file readable: 100 = neutral.
+[colorgrade]
+	#Enable ColorGrade.
+	#Applies saturation, vibrance, contrast, brightness, white balance and the
+	#shadow/highlight options to the whole world render. UI and text are untouched.
+	enableColorGrade = false
+	#Overall saturation in percent. 100 = untouched, 0 = grayscale, 200 = twice as saturated.
+	# Default: 119.0
+	# Range: 0.0 ~ 200.0
+	colorGradeSaturation = 119.0
+	#Vibrance in percent. Lifts the saturation of muted colors more than already vivid ones.
+	# Default: 125.0
+	# Range: 0.0 ~ 200.0
+	colorGradeVibrance = 125.0
+	#Contrast in percent. 100 = untouched.
+	# Default: 100.0
+	# Range: 50.0 ~ 150.0
+	colorGradeContrast = 100.0
+	#Brightness in percent. 100 = untouched.
+	# Default: 100.0
+	# Range: 50.0 ~ 150.0
+	colorGradeBrightness = 100.0
+	#Color temperature from -100 (cooler / bluer) to +100 (warmer / more orange). 0 = neutral.
+	# Default: 0.0
+	# Range: -100.0 ~ 100.0
+	colorGradeTemperature = 0.0
+	#Color tint from -100 (greener) to +100 (more magenta). 0 = neutral.
+	# Default: 0.0
+	# Range: -100.0 ~ 100.0
+	colorGradeTint = 0.0
+	#Gamma in percent. Reshapes the midtones without touching pure black or white; 100 = untouched.
+	# Default: 99.0
+	# Range: 50.0 ~ 150.0
+	colorGradeGamma = 99.0
+	#Shadow lift from -100 (crushed blacks) to +100 (lifted, brighter shadows). 0 = neutral.
+	# Default: 0.0
+	# Range: -100.0 ~ 100.0
+	colorGradeShadows = 0.0
+	#Highlight boost from -100 (dulled highlights) to +100 (brighter highlights). 0 = neutral.
+	# Default: 0.0
+	# Range: -100.0 ~ 100.0
+	colorGradeHighlights = 0.0
+
+#Sun & Moon Rays (lightweight crepuscular shafts through tree canopies and block gaps).
+[sunrays]
+	#Enable Sun & Moon Rays.
+	enableSunRays = true
+	#Enable warm golden rays during the day, sunrise, and sunset.
+	sunRaysSunEnabled = true
+	#Intensity of the Sun Rays.
+	# Default: 0.8
+	# Range: 0.0 ~ 2.0
+	sunRaysSunIntensity = 0.5909090638160706
+	#Length of the Sun light shafts across the screen.
+	# Default: 0.9
+	# Range: 0.3 ~ 1.2
+	sunRaysSunLength = 0.7998579740524292
+	#Enable cool silvery-blue rays from the moon at night.
+	sunRaysMoonEnabled = true
+	#Intensity of the Moon Rays (subtle by default).
+	# Default: 0.5
+	# Range: 0.0 ~ 2.0
+	sunRaysMoonIntensity = 0.20454545319080353
+	#Length of the Moon light shafts across the screen.
+	# Default: 0.75
+	# Range: 0.3 ~ 1.2
+	sunRaysMoonLength = 0.5019886493682861

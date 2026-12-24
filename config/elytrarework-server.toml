@@ -1,0 +1,96 @@
+[boost]
+	#Multiplier for every elytra boost.
+	#Fireworks: multiplies the speed a rocket pushes you to (vanilla ~1.7 blocks/tick).
+	#Riptide while gliding: multiplies the launch.
+	#0.75 = boost cut by 0.25. 0 = rockets do nothing while gliding.
+	# Default: 0.75
+	# Range: 0.0 ~ 10.0
+	boostMultiplier = 0.75
+	#Also apply boostMultiplier to Riptide tridents used while gliding.
+	affectRiptide = true
+
+[water]
+	#Gliding stops as soon as the player touches water (also stops the underwater rocket trick).
+	stopGlidingInWater = true
+
+[rain]
+	#Above this Y the player is over the clouds: no rain penalties and no rain cooling.
+	#Vanilla overworld clouds are at 192.
+	# Default: 192.0
+	# Range: -2048.0 ~ 4096.0
+	cloudHeight = 192.0
+	#Extra firework multiplier while flying in rain (stacks with boostMultiplier).
+	#0.75 = rockets are 25% worse in rain.
+	# Default: 0.75
+	# Range: 0.0 ~ 10.0
+	rainFireworkMultiplier = 0.75
+	#In rain the elytra slowly loses speed, down to this fraction of maxGlideSpeed.
+	#0.25 = slows down to 25% of the maximum, never below it.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	rainMomentumFloor = 0.25
+	#The 'maximum' elytra speed used by rainMomentumFloor, in blocks per tick.
+	#1.67 is about the vanilla top speed with rockets (~33 m/s).
+	# Default: 1.67
+	# Range: 0.0 ~ 10.0
+	maxGlideSpeed = 1.67
+	#How fast speed is lost in rain: fraction of the current speed removed each tick.
+	#0.005 = 0.5% per tick (about 10% per second).
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	rainSlowdownPerTick = 0.005
+
+[overheat]
+	#Enable the firework overheat meter.
+	enabled = true
+	#Overheat added by every rocket used while gliding, in percent.
+	# Default: 14.0
+	# Range: 0.0 ~ 1000.0
+	heatPerRocket = 14.0
+	#Extra overheat per flight level of the rocket, in percent (level 1 rocket = 14 + 6 = 20%).
+	# Default: 6.0
+	# Range: 0.0 ~ 1000.0
+	heatPerFlightLevel = 6.0
+	#Cooling per tick, in percent.
+	# Default: 0.05
+	# Range: 0.0 ~ 100.0
+	coolingPerTick = 0.05
+	#Cooling per tick while in rain (below the clouds), in percent.
+	# Default: 0.1
+	# Range: 0.0 ~ 100.0
+	coolingPerTickRain = 0.1
+	#Cooling per tick while in water, in percent.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	coolingPerTickWater = 1.0
+	#The player explodes when the meter goes above this value, in percent. The HUD bar is full at this value.
+	# Default: 100.0
+	# Range: 1.0 ~ 100000.0
+	explodeAbove = 100.0
+	#Power of each explosion (TNT = 4).
+	# Default: 4.0
+	# Range: 0.0 ~ 64.0
+	explosionPower = 4.0
+	#Number of explosions set off at once (3 = like 3 TNT going off together).
+	# Default: 3
+	# Range: 0 ~ 16
+	explosionCount = 4
+	#Overheat explosions break blocks like TNT.
+	explosionBreaksBlocks = true
+	#Flight level of the free rocket boost given after surviving the explosion. 0 = none.
+	# Default: 3
+	# Range: 0 ~ 127
+	recoveryBoostLevel = 3
+	#Overheat removed after surviving the explosion, in percent points.
+	# Default: 50.0
+	# Range: 0.0 ~ 100000.0
+	heatRemovedAfterExplosion = 50.0
+	#Steam when cooling in rain/water, smoke when the meter is above 75%.
+	particles = true
+	#true: a rocket's heat flows into the meter smoothly while the rocket burns (~1-2.5 seconds, longer for higher flight levels).
+	#false: it flows in over heatBuildUpTicks instead.
+	heatOverRocketBurnTime = true
+	#Ticks a rocket's heat takes to flow in when heatOverRocketBurnTime is false. 1 = instant.
+	# Default: 20
+	# Range: 1 ~ 1200
+	heatBuildUpTicks = 20

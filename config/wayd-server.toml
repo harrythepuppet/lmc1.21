@@ -1,0 +1,15 @@
+#Pass each player's screen category on to the players around them.
+relay = true
+#Only players within this many blocks receive it.
+# Default: 32
+# Range: 1 ~ 512
+max_distance = 32
+
+#Item-aware station actions: the server notices an item put into a furnace, or a result taken from a crafting table,
+#anvil, smithing table or grindstone, and tells the players around which item it was (only its id). One switch each.
+[stations]
+	furnace = true
+	crafting = true
+	anvil = true
+	smithing = true
+	grindstone = true

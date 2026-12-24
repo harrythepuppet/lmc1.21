@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "style": "CROSS",
+  "thickness": 1,
+  "length": 2,
+  "gap": 2,
+  "showDot": false,
+  "dotSize": 1,
+  "scale": 1,
+  "colorR": 255,
+  "colorG": 255,
+  "colorB": 255,
+  "colorA": 128,
+  "outline": true,
+  "outlineA": 160,
+  "outlineThickness": 1,
+  "invert": true
+}

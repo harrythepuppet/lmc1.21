@@ -1,0 +1,68 @@
+{
+  "configVersion": 1,
+  "showSkinPreviewOverlay": false,
+  "overlayPosition": "BOTTOM_RIGHT",
+  "previewScale": 30,
+  "guiScale": 1,
+  "enablePlayerPreviewCustomization": false,
+  "showTitleScreenPreview": true,
+  "showPauseMenuPreview": false,
+  "compactChangeSkinButton": false,
+  "hideChangeSkinButton": false,
+  "hudOverlayRotation": 20.0,
+  "sizeModelPreviewPercentageTitleScreen": 0,
+  "sizeModelPreviewPercentageSkinMenu": 0,
+  "sizeModelPreviewPercentageCapeMenu": 0,
+  "sizeModelPreviewPercentagePauseMenu": 0,
+  "sizeModelPreviewPercentageHudOverlay": 30,
+  "positionOffsetXTitleScreen": 0,
+  "positionOffsetYTitleScreen": 0,
+  "positionOffsetXSkinMenu": 0,
+  "positionOffsetYSkinMenu": 0,
+  "positionOffsetXCapeMenu": 0,
+  "positionOffsetYCapeMenu": 0,
+  "positionOffsetXPauseMenu": 0,
+  "positionOffsetYPauseMenu": 0,
+  "positionOffsetXHudOverlay": 0,
+  "positionOffsetYHudOverlay": 0,
+  "animationSpeed": 1.0,
+  "enableSmoothRotation": true,
+  "capeAnimationSpeeds": {
+    "known:rickroll": 0.42897016
+  },
+  "maxCachedTextures": 100,
+  "networkTimeout": 5000,
+  "disableSkinTransparency": false,
+  "hideBuiltInCapes": false,
+  "favoriteCapes": [],
+  "skinSortMode": "LATEST_LAST",
+  "skinListRows": false,
+  "menuBackgroundStyle": "vanilla_blur",
+  "immersiveMenu": true,
+  "enablePlayerOwnSkinSystem": true,
+  "activeSkinHash": "sha256-9e246b1384d01495e14559a4c32764c2957049a594ea896c6c1b485212ec3937",
+  "activeCpmModelHash": "",
+  "pendingCpmSkinModeReset": true,
+  "activeModelType": "auto",
+  "activeCapeHash": "known:rickroll",
+  "activeElytraId": "",
+  "playerOwnSkinHash": "sha256-9e246b1384d01495e14559a4c32764c2957049a594ea896c6c1b485212ec3937",
+  "playerOwnSkinHidden": false,
+  "capesFollowSkins": true,
+  "sharedLibraryPreferencesMerged": true,
+  "playerOwnSkinTexture": "https://textures.minecraft.net/texture/9e246b1384d01495e14559a4c32764c2957049a594ea896c6c1b485212ec3937",
+  "playerOwnSkinAccount": "9aa1e045-4923-47ee-a807-2c4ac49725cd:HarryThePuppet",
+  "accountSkins": {
+    "skins": {
+      "9aa1e045-4923-47ee-a807-2c4ac49725cd:HarryThePuppet": "sha256-9e246b1384d01495e14559a4c32764c2957049a594ea896c6c1b485212ec3937"
+    },
+    "migrated": true
+  },
+  "accountNicknames": {
+    "nicknames": {}
+  },
+  "accountHiddenArmor": {
+    "hidden": {},
+    "cosmetics": {}
+  }
+}

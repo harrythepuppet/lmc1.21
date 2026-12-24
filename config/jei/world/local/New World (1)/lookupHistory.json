@@ -1,0 +1,21 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"netherdescent:sythian_stalk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherdescent:sythian_scaffolding"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherdescent:cut_pendorite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherdescent:cut_pendorite_stairs"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spawn:cracked_rotten_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spawn:rotten_stairs"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"spawn:rotten_slab"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"fletching-expanded:quiver"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:pink_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:light_blue_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:white_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:green_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:lime_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wan_ancient_beasts:light_gray_hang_glider"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:dragon_breath"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

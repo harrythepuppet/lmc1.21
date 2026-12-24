@@ -1,0 +1,105 @@
+ServerEvents.recipes(event => {
+    event.recipes.farmersdelight.cutting(
+        'minecraft:leather',
+        '#farmersdelight:tools/knives', // tool
+        [ // results
+            Item.of('minecraft:rabbit_hide', 2),
+            Item.of('minecraft:rabbit_hide')
+                .withChance(0.5)
+        ],
+        // '' // sound
+	),
+    event.remove({ output: 'farmersdelight:wheat_dough' }),
+    event.remove({ id: 'farmersdelight:wheat_dough_from_water' }),
+
+    event.recipes.shapeless('farmersdelight:wheat_dough',[
+    Ingredient.of(['minecraft:wheat','nears:cinder_grain', 'farmersdelight:rice']),
+    Ingredient.of(['minecraft:wheat','nears:cinder_grain', 'farmersdelight:rice']),
+    Item.of('minecraft:potion', '{Potion:"minecraft:water"}').strongNBT()
+])
+    .replaceIngredient(
+    Item.of('minecraft:potion', '{Potion:"minecraft:water"}').strongNBT(),
+    'minecraft:glass_bottle'
+  ),
+    event.replaceInput(
+    { mod: 'farmersdelight' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+        event.replaceInput(
+    { id: 'endersdelight:chorus_pie' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+    event.remove({ id: 'minecraft:pumpkin_pie' }),//PIES
+    event.remove({ id: 'farmersdelight:pie_crust' }),
+    event.remove({ id: 'naturalist:pumpkin_pie' }),
+
+    event.shaped('kubejs:raw_pie_crust', [// arg 1: output
+    'DMD', // arg 2: the shape (array of strings)
+  ], {
+    D: 'farmersdelight:wheat_dough', 
+    M: 'farmersdelight:milk_bottle',  //arg 3: the mapping object
+  }),
+  //  .replaceIngredient( Item.of('farmersdelight:milk_bottle'), 'minecraft:glass_bottle' ), // bugged recipe for some reason
+
+  event.smelting(
+    'farmersdelight:pie_crust',
+    'kubejs:raw_pie_crust'
+  )
+  .xp(0.35)
+  .cookingTime(200),
+
+  event.smoking(
+    'farmersdelight:pie_crust',
+    'kubejs:raw_pie_crust'
+  )
+  .xp(0.35)
+  .cookingTime(100),
+
+  event.recipes.farmersdelight.cooking(
+	    ['spawn:mucus', 'minecraft:dried_kelp', 'farmersdelight:wheat_dough'],
+	    'spawn:escargot', // output
+	    30, // exp
+	    10, // cookTime
+	    'spawn:snail_shell', // container
+	),
+  event.remove({ id: 'spawn:escargot' }),
+  event.remove({ id: 'spawn:clam_chowder_fd' }),
+  event.remove({ id: 'minecraft:cake' }),//cakes
+  event.remove({ id: 'nears:cake_from_cinder_grain' }),
+  event.remove({ id: 'naturalist:cake' }), //cookies
+  event.remove({ id: 'minecraft:bread' }),
+  event.replaceInput(
+    { id: '/cookie/' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+  event.replaceInput(
+    { id: '/cooking/' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+  event.replaceInput(
+    { id: 'natures_spirit:pizza' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+  event.replaceInput(
+    { id: 'enders_delight:strange_eclair' },
+    'minecraft:wheat',
+    'farmersdelight:wheat_dough'
+    ),
+  // RECIPES NOT RELATED TO COOKING
+
+  event.recipes.farmersdelight.cutting(
+        'spelunkery:tangle_roots',
+        '#forge:tools/axes', // tool
+        [ // results
+            Item.of('farmersdelight:straw'),
+            Item.of('farmersdelight:straw')
+                .withChance(0.25)
+        ],
+        // '' // sound
+	)
+})

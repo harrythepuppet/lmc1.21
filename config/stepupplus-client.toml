@@ -1,0 +1,4 @@
+#Whether Step-Assist is enabled by default.
+stepAssistEnabled = true
+#Whether Jump-over-Fence is enabled by default.
+fenceJumpEnabled = true

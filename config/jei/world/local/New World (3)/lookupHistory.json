@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"infernalexp:glowlight_glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"infernalexp:glowlight_glass_pane"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherdescent:soul_fire_rod"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"netherdescent:pendorite_fire_rod"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

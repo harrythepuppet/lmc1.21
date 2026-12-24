@@ -1,0 +1,11 @@
+{
+  "_help": "Which weapons each enchantment can go on: \"bow\", \"crossbow\" or \"both\". Read again on /reload.",
+  "power": "both",
+  "punch": "both",
+  "flame": "both",
+  "infinity": "both",
+  "multishot": "both",
+  "piercing": "both",
+  "quick_charge": "both",
+  "nova_structures:ghasted": "bow"
+}

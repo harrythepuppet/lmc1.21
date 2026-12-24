@@ -1,0 +1,98 @@
+// kubejs/startup_scripts/creative_tabs.js
+// Creative tab edits (NeoForge 1.21.1 / KubeJS 7). Needs a full game restart.
+// Groups (Knives, Longswords, Clams, ...) are NOT KubeJS: they live in config/inventory_item_groups.json.
+
+// All registered item IDs, read straight from the game registry.
+// (Ingredient.of(/regex/) returned nothing this early in startup, so it is not used.)
+let ctAll = null
+function ctAllIds() {
+  if (ctAll !== null) return ctAll
+  ctAll = []
+  try {
+    let keys = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM.keySet().toArray()
+    for (let i = 0; i < keys.length; i++) ctAll.push(String(keys[i]))
+    console.info('creative_tabs: item registry has ' + ctAll.length + ' entries')
+  } catch (e) {
+    console.error('creative_tabs: cannot read item registry: ' + e)
+  }
+  return ctAll
+}
+
+// IDs matching a RegExp, no duplicates.
+function ctIds(re) {
+  let all = ctAllIds()
+  let out = []
+  for (let i = 0; i < all.length; i++) {
+    if (re.test(all[i]) && out.indexOf(all[i]) === -1) out.push(all[i])
+  }
+  return out
+}
+
+// Keep only IDs that are really registered (skips missing mods instead of throwing).
+function ctExisting(ids) {
+  let all = ctAllIds()
+  if (all.length === 0) return ids
+  return ids.filter(id => all.indexOf(id) !== -1)
+}
+
+function ctAdd(event, ids) {
+  ctExisting(ids).forEach(id => event.add(id))
+}
+
+function ctRemove(event, ids) {
+  ids.forEach(id => event.remove(id))
+}
+
+// Fight Club daggers + Farmer's Delight knives + First Steps knives
+let ctKnives = ctIds(/^fight_club:.*dagger$/).concat(ctIds(/^farmersdelight:.*_knife$/), ctIds(/^firststeps:.*_knife$/))
+
+console.info('creative_tabs: ' + ctKnives.length + ' knives/daggers found: ' + ctKnives.join(', '))
+
+// Spawn mod clam case blocks
+// Wan's Ancient Beasts hang gliders (plain + 16 dyed)
+let ctGliders = ['hang_glider'].concat(
+  'white light_gray gray black brown red orange yellow lime green light_blue cyan blue purple magenta pink'
+    .split(' ').map(c => c + '_hang_glider')
+).map(id => 'wan_ancient_beasts:' + id)
+
+let ctClams = ['yellow', 'purple', 'red', 'white'].map(c => 'spawn:clam_case_' + c)
+
+// 1) Tools and Utilities: the eight eyes
+StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
+  ctAdd(event, [
+    'epfragments73:ruined_eye', 'epfragments73:golden_eye', 'epfragments73:ancient_eye',
+    'epfragments73:dark_eye', 'epfragments73:withered_eye', 'epfragments73:gusty_eye',
+    'epfragments73:wealthy_eye', 'epfragments73:sandy_eye',
+    'minecraft:ender_eye'
+  ])
+  ctAdd(event, ctGliders)
+})
+
+// Move hang gliders out of Wan's Ancient Beasts' own tab
+StartupEvents.modifyCreativeTab('wan_ancient_beasts:items', event => {
+  ctRemove(event, ctGliders)
+})
+
+// 2) Weapons (Combat) tab: knives
+StartupEvents.modifyCreativeTab('minecraft:combat', event => {
+  ctAdd(event, ctKnives)
+  ctAdd(event, [
+    'minecraft:arrow', 'natures_spirit:cheese_arrow', 'fletching-expanded:iron_arrow',
+    'fletching-expanded:frost_arrow', 'fletching-expanded:flame_arrow', 'minecraft:spectral_arrow',
+    'fletching-expanded:amethyst_arrow', 'fletching-expanded:echo_arrow', 'fletching-expanded:slime_arrow',
+    'fletching-expanded:phantom_arrow', 'fletching-expanded:homing_arrow'
+  ])
+})
+
+// 3) Delete the Fight Club tab: empty it (an empty category tab is hidden)
+StartupEvents.modifyCreativeTab('fight_club:combat', event => {
+  ctRemove(event, ctIds(/^fight_club:/))
+})
+
+// 6) Clams: out of Colored Blocks, into Natural Blocks
+StartupEvents.modifyCreativeTab('minecraft:colored_blocks', event => {
+  ctRemove(event, ctClams)
+})
+StartupEvents.modifyCreativeTab('minecraft:natural_blocks', event => {
+  ctAdd(event, ctClams)
+})

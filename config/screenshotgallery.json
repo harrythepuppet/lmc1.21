@@ -1,0 +1,13 @@
+{
+  "gridSize": "MEDIUM",
+  "fadeAnimations": true,
+  "showMetadata": false,
+  "squareButton": true,
+  "customScreenshotDir": "",
+  "buttonOffsetX": 0,
+  "buttonOffsetY": 0,
+  "buttonRow": 0,
+  "buttonSide": 1,
+  "buttonRowOffset": 0,
+  "favorites": []
+}

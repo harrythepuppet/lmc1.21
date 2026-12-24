@@ -1,0 +1,7 @@
+{
+  "showLods": true,
+  "fogSlider": true,
+  "hideClouds": true,
+  "ignoreZoomDetection": true,
+  "turboFollowsView": true
+}

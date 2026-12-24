@@ -1,0 +1,94 @@
+#Trial Spawner settings
+[trial_spawners]
+	#How many times a normal Trial Spawner can be beaten before it is used up for good.
+	#0 = unlimited (vanilla behaviour).
+	# Default: 3
+	# Range: 0 ~ 10000
+	normalSpawnerWaves = 3
+	#How many times an Ominous Trial Spawner can be beaten before it is used up for good.
+	#0 = unlimited.
+	# Default: 6
+	# Range: 0 ~ 10000
+	ominousSpawnerWaves = 6
+	#Cooldown between waves (fights) of a Trial Spawner, in minutes. Vanilla is 30.
+	# Default: 5
+	# Range: 1 ~ 30
+	waveCooldownMinutes = 5
+	#Chance (0.0 - 1.0) that a Trial Spawner in a newly generated structure is generated as an Ominous Trial Spawner.
+	#Only affects chunks generated after the mod is installed.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	ominousSpawnerGenerationChance = 0.2
+	#Replace vanilla monster spawners (dungeons, mineshafts, strongholds, fortresses, modded structures)
+	#with Trial Spawners when their chunk is generated. The mobs (with all their NBT) are copied over.
+	#Only affects newly generated chunks.
+	replaceVanillaSpawners = true
+
+	#What a replaced vanilla spawner turns into. These are relative weights:
+	#the chance of each block is its weight divided by the sum of all four.
+	#With the defaults (60/25/10/5) they add up to 100, so they read as percentages.
+	#Set a weight to 0 to never get that block. If all four are 0, spawners are left as they are.
+	[trial_spawners.replacement_weights]
+		#Trial Spawner (keeps the original spawner's mobs)
+		# Default: 60
+		# Range: 0 ~ 1000
+		trialSpawner = 60
+		#Ominous Trial Spawner (keeps the original spawner's mobs)
+		# Default: 25
+		# Range: 0 ~ 1000
+		ominousTrialSpawner = 25
+		#Vault (opened with a Key)
+		# Default: 10
+		# Range: 0 ~ 1000
+		vault = 10
+		#Ominous Vault (opened with an Ominous Key)
+		# Default: 5
+		# Range: 0 ~ 1000
+		ominousVault = 5
+
+#Trial Spawner and Vault blocks
+[trial_blocks]
+	#How long Trial Spawners and Vaults take to mine, compared to obsidian with the same tool.
+	#2.0 = twice as long as obsidian. They need the same pickaxe as obsidian (diamond or better) for full speed,
+	#and never drop anything. 0 = vanilla mining speed.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	miningTimeVsObsidian = 2.0
+	#A used-up (dark) Vault gives off no particles. It lights up again when someone who can open it comes near.
+	hideUsedVaultParticles = true
+	#A used-up Trial Spawner (all waves beaten) goes fully quiet: dark, with no smoke, flames or sound.
+	#false = it keeps the cooldown smoke forever.
+	hideUsedSpawnerParticles = true
+
+#Loot settings. When enabled, rewards come from these loot tables, which you can replace with a datapack:
+#  trialrework:spawners/trial_spawner
+#  trialrework:spawners/ominous_trial_spawner
+#  trialrework:vaults/vault
+#  trialrework:vaults/ominous_vault
+[loot]
+	#Make every Trial Spawner use the trialrework spawner loot tables instead of the loot set in its block data.
+	overrideSpawnerLoot = true
+	#Make every Vault use the trialrework vault loot tables instead of the loot set in its block data.
+	overrideVaultLoot = true
+
+#Raid / illager settings
+[raids]
+	#Killing a patrol captain (outside of a raid) gives the killer Bad Omen, like before 1.21.
+	#The level goes up by one for each extra captain killed, up to level V.
+	captainGivesBadOmen = true
+	#Duration of that Bad Omen, in ticks (20 ticks = 1 second). Default 6000 = 5 minutes.
+	# Default: 6000
+	# Range: 20 ~ 1000000
+	badOmenDurationTicks = 6000
+	#Illager patrols can only spawn when the chosen player is near a village (vanilla does the opposite).
+	patrolsOnlyNearVillages = true
+	#How close to a village the player must be for a patrol to spawn, in chunk sections (1 section = 16 blocks).
+	#5 is the largest distance the game tracks.
+	# Default: 4
+	# Range: 0 ~ 5
+	patrolVillageRangeSections = 4
+
+#Cosmetics
+[cosmetics]
+	#Players can put any banner in their helmet slot and wear it like an illager captain.
+	bannersOnHead = true

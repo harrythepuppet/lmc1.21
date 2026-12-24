@@ -1,0 +1,12 @@
+#Block breaking speed by hand (or with an item that is no use on the block), compared with vanilla.
+# Default: 0.75
+# Range: 0.01 ~ 10.0
+handBreakingSpeed = 0.75
+#Time to break a log or wood block by hand, compared with breaking stone by hand.
+# Default: 0.8
+# Range: 0.01 ~ 10.0
+logHandTimeVsStone = 0.8
+#Chance of straw when a knife harvests a block with 'grass' or 'fern' in its id.
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+knifeStrawChance = 0.05

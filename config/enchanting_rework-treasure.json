@@ -1,0 +1,35 @@
+{
+  "_help": "\"enchantment\": \"structure\" (or a list of structures). Listed enchantments are treasure and found as books in that structure's chests. Vanilla or modded ids both work. chance_per_chest: chance that a chest of that structure holds one of its books; 'default' is used for structures not listed there. A value starting with chests/ is a loot table name.",
+  "treasure": {
+    "enchanting_rework:keeping": "minecraft:ancient_city",
+    "minecraft:depth_strider": "minecraft:buried_treasure",
+    "minecraft:aqua_affinity": "minecraft:buried_treasure",
+    "enchanting_rework:flame_touch": "minecraft:desert_pyramid",
+    "minecraft:frost_walker": "minecraft:igloo",
+    "enchanting_rework:crust_walker": "minecraft:fortress",
+    "enchanting_rework:towering_step": "minecraft:pillager_outpost",
+    "enchanting_rework:magma_strider": "minecraft:ruined_portal",
+    "enchanting_rework:air_affinity": [
+      "minecraft:chests/village/village_plains_house",
+      "minecraft:chests/village/village_desert_house",
+      "minecraft:chests/village/village_savanna_house",
+      "minecraft:chests/village/village_snowy_house",
+      "minecraft:chests/village/village_taiga_house"
+    ]
+  },
+  "chance_per_chest": {
+    "default": 0.25,
+    "minecraft:ancient_city": 0.1,
+    "minecraft:buried_treasure": 0.75,
+    "minecraft:desert_pyramid": 0.15,
+    "minecraft:igloo": 0.85,
+    "minecraft:fortress": 0.15,
+    "minecraft:pillager_outpost": 0.5,
+    "minecraft:ruined_portal": 0.6,
+    "minecraft:chests/village/village_plains_house": 0.85,
+    "minecraft:chests/village/village_desert_house": 0.85,
+    "minecraft:chests/village/village_savanna_house": 0.85,
+    "minecraft:chests/village/village_snowy_house": 0.85,
+    "minecraft:chests/village/village_taiga_house": 0.85
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "backendUrl": "https://backend.lanplus.dev",
+  "heartbeatSeconds": 15,
+  "relayEnabled": true,
+  "relayDevAddress": "",
+  "relayDevPlaintext": false,
+  "skinUrl": "",
+  "skinSlim": false,
+  "skinCustomActive": true,
+  "discordEnabled": true,
+  "discordAppId": "1516914761626030170",
+  "theme": "custom",
+  "customAccent": 11569119,
+  "customBackground": 3486514,
+  "customText": 15657181,
+  "customMuted": 13288116,
+  "uiOpacity": 100,
+  "voiceEnabled": true,
+  "voiceHost": "relay.lanplus.dev:24454",
+  "seenUpdateVersion": "",
+  "localCosmeticLoadout": {}
+}

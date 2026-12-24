@@ -1,0 +1,86 @@
+#How often and how widely the rain looks at blocks around players.
+[general]
+	#Ticks between rain checks (20 = once a second).
+	# Default: 20
+	# Range: 1 ~ 1200
+	effectIntervalTicks = 20
+	#Chunks around each player that the rain affects.
+	# Default: 4
+	# Range: 1 ~ 16
+	chunkRadius = 4
+	#Random block columns picked in every chunk on each check (like random ticks).
+	# Default: 3
+	# Range: 1 ~ 64
+	columnsPerChunk = 3
+
+#Rain in temperate biomes (biomes where it rains, not snows).
+[rain]
+	#Rain can push crops up one growth stage.
+	cropGrowth = true
+	#Chance that a picked crop under the rain grows one stage.
+	#0.10 = crops grow about 1.25x as fast as vanilla while it rains (watered field, default general settings).
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	cropGrowthChance = 0.1
+	#Rain can grow grass and flowers (or saplings in forests).
+	grassGrowth = true
+	#Chance that a picked grass block grows grass around it, like bone meal (no particles).
+	# Default: 5.0E-4
+	# Range: 0.0 ~ 1.0
+	grassGrowthChance = 5.0E-4
+	#In forest biomes: chance that a picked grass block gets a sapling instead.
+	# Default: 3.0E-4
+	# Range: 0.0 ~ 1.0
+	saplingChance = 3.0E-4
+	#How far to look for a tree whose sapling gets planted.
+	# Default: 16
+	# Range: 2 ~ 32
+	saplingSearchRadius = 16
+	#Fishing in the rain is luckier and faster.
+	fishing = true
+	#Extra luck while your bobber sits in water under the rain (Luck of the Sea I = 1).
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	fishingLuck = 1.0
+	#Each tick, chance to take one more tick off the wait for a fish (vanilla rain already uses 0.25).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	fishingSpeedChance = 0.25
+
+#Snow in cold biomes.
+[snow]
+	#Players slowly freeze while it snows, unless a light source is near.
+	freezing = true
+	#Freeze points gained per second. Full freeze is 140, so 4 = about 35 seconds.
+	# Default: 4
+	# Range: 1 ~ 40
+	freezePerSecond = 4
+	#A light source within this many blocks keeps you warm.
+	# Default: 3
+	# Range: 1 ~ 8
+	lightRadius = 3
+	#Lowest light a block must give off to count as a light source (torch = 14, candle = 3).
+	# Default: 1
+	# Range: 1 ~ 15
+	minLightLevel = 1
+	#Only freeze players who are out under the open sky.
+	freezeNeedsSky = true
+	#Let players reach full freeze and take freezing damage. If false, they stop just short of it.
+	freezeDamage = true
+
+#Sandstorms: rain in biomes from the weathertweaks:sandstorm tag.
+[sandstorm]
+	#Sandstorms slow down mobs.
+	slowMobs = true
+	#Speed lost during a normal sandstorm (0.10 = 10%).
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	rainSlowdown = 0.1
+	#Speed lost during a thunder sandstorm (0.25 = 25%).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	thunderSlowdown = 0.25
+	#Players are slowed too.
+	affectPlayers = true
+	#Only slow mobs that are out under the open sky (not in caves or buildings).
+	needsSky = true

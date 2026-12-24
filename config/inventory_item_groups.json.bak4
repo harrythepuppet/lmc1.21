@@ -1,0 +1,1437 @@
+{
+  "sort": "DEFAULT",
+  "showItemsInGroup": false,
+  "groups": [
+    {
+      "groupName": "logs",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "log",
+        "stem",
+        "bamboo_block"
+      ],
+      "nonContainedItems": [
+        "stripped"
+      ]
+    },
+    {
+      "groupName": "woods",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wood",
+        "hyphae"
+      ],
+      "nonContainedItems": [
+        "stripped"
+      ]
+    },
+    {
+      "groupName": "stripped_logs",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "log",
+        "stem",
+        "bamboo_block"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "stripped_woods",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wood",
+        "hyphae"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "stairs",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "stair"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "slabs",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "slab"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "planks",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "planks",
+        "mosaic"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "fence_gates",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "fence_gate"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "fences",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "fence"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "trapdoors",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "trapdoor"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "doors",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "door"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "pressure_plates",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "pressure_plate"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "buttons",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "button"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "bars",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "bar"
+      ],
+      "nonContainedItems": [
+        "cinnabar"
+      ]
+    },
+    {
+      "groupName": "chains",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "chain"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "copper",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "copper"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "walls",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wall"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "decorative_stone",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "bricks",
+        "chiseled",
+        "tiles",
+        "polished"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "sandstone",
+      "tabId": "minecraft:building_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "sandstone"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "wool_stairs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wool_stairs"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "wool_slabs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wool_slab"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "wool",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "wool"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "carpets",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "carpet"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "glazed_terracotta",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "glazed_terracotta"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "terracotta",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "terracotta"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "concrete_powder",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "concrete_powder"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "concrete_stairs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "concrete_stairs"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "concrete_slabs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "concrete_slab"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "concrete",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "concrete"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "glass_panes",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "glass_pane"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "glass",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "glass"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "shulker_boxes",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "shulker_box"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "candles",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "candle"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "banners",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "banner"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "beds",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "bed"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "cushions",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "_cushion"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "ores",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "_ore",
+        "debris",
+        "raw_"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "mushrooms",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "mushroom",
+        "fungus"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "saplings",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "sapling",
+        "propagule"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "ground_cover",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "fern",
+        "_grass",
+        "bush",
+        "_sprouts",
+        "hanging_moss",
+        "_vines",
+        "shrub"
+      ],
+      "nonContainedItems": [
+        "_bush"
+      ]
+    },
+    {
+      "groupName": "seeds",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "seeds",
+        "_pod"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "lilac",
+      "tabId": "peony",
+      "equivalentItems": [],
+      "containedItems": [
+        "pitcher_plant"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "leaves",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "leaves"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "coral_blocks",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "coral_block"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "coral_decorations",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "coral"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "stone",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        ":stone",
+        "diorite",
+        "andesite",
+        "granite",
+        "tuff",
+        "basalt",
+        "blackstone",
+        "deepslate"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "logs",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "log",
+        "stem"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "lanterns",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "lantern"
+      ],
+      "nonContainedItems": [
+        "sea"
+      ]
+    },
+    {
+      "groupName": "chains",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "chain"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "bulbs",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "bulb"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "anvils",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "anvil"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "lightning_rods",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "lightning_rod"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "shelves",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "_shelf"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "hanging_signs",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "hanging_sign"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "signs",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "sign"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "chests",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "chest"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "shulker_boxes",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "shulker_box"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "beds",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "_bed"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "candles",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "candle"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "banners",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "banner"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "skulls",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "head",
+        "skull"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "golem_statues",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "golem_statue"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "infested_stone",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "infested"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "paintings",
+      "tabId": "minecraft:functional_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "painting"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "bulbs",
+      "tabId": "minecraft:redstone_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "bulb"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "pressure_plates",
+      "tabId": "minecraft:redstone_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "pressure_plate"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "transport",
+      "tabId": "minecraft:redstone_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "minecart",
+        "boat",
+        "_raft"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "chests",
+      "tabId": "minecraft:redstone_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "chest"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "rails",
+      "tabId": "minecraft:redstone_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "rail"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "shovels",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "shovel"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "pickaxes",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "pickaxe"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "axes",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "axe"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "hoes",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "hoe"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "bundles",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "bundle"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "firework_rockets",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "firework_rocket"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "harnesses",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "harness"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "chest_boats",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "chest_boat",
+        "chest_raft"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "boats",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "boat",
+        "_raft"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "rails",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "rail"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "minecarts",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "minecart"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "discs",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "disc"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "goat_horns",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "goat_horn"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "creature_buckets",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [],
+      "containedItems": [
+        "cod_bucket",
+        "salmon_bucket",
+        "tropical_fish_bucket",
+        "pufferfish_bucket",
+        "axolotl_bucket",
+        "tadpole_bucket",
+        "sulfur_cube_bucket"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "swords",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "sword"
+      ],
+      "nonContainedItems": [
+        "longsword"
+      ]
+    },
+    {
+      "groupName": "spears",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "spear"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "axes",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "axe"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "helmets",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "helmet"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "chestplates",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "chestplate"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "leggings",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "leggings"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "boots",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "boots"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "horse_armor",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "horse_armor"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "nautilus_armor",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "nautilus_armor"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "eggs",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "egg"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "tipped_arrows",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "tipped_arrow"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "firework_rockets",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "firework_rocket"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "suspicious_stews",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "suspicious_stew"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "ominous_bottles",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "ominous_bottle"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "splash_potions",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "splash_potion"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "lingering_potions",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "lingering_potion"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "potions",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "potion"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "cooked_food",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "cooked"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "raw_food",
+      "tabId": "minecraft:food_and_drinks",
+      "equivalentItems": [],
+      "containedItems": [
+        "beef",
+        "porkchop",
+        "mutton",
+        "chicken",
+        "rabbit",
+        ":cod",
+        "salmon"
+      ],
+      "nonContainedItems": [
+        "rabbit_"
+      ]
+    },
+    {
+      "groupName": "dyes",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [],
+      "containedItems": [
+        "dye"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "banner_patterns",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [],
+      "containedItems": [
+        "banner_pattern"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "pottery_sherds",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [],
+      "containedItems": [
+        "pottery_sherd"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "smithing_templates",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [],
+      "containedItems": [
+        "smithing_template"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "enchanted_books",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [],
+      "containedItems": [
+        "enchanted_book"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin",
+        "natures_spirit:white_kaolin",
+        "natures_spirit:light_gray_kaolin",
+        "natures_spirit:gray_kaolin",
+        "natures_spirit:black_kaolin",
+        "natures_spirit:brown_kaolin",
+        "natures_spirit:red_kaolin",
+        "natures_spirit:orange_kaolin",
+        "natures_spirit:yellow_kaolin",
+        "natures_spirit:lime_kaolin",
+        "natures_spirit:green_kaolin",
+        "natures_spirit:cyan_kaolin",
+        "natures_spirit:light_blue_kaolin",
+        "natures_spirit:blue_kaolin",
+        "natures_spirit:purple_kaolin",
+        "natures_spirit:magenta_kaolin",
+        "natures_spirit:pink_kaolin"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin Stairs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin_stairs",
+        "natures_spirit:white_kaolin_stairs",
+        "natures_spirit:light_gray_kaolin_stairs",
+        "natures_spirit:gray_kaolin_stairs",
+        "natures_spirit:black_kaolin_stairs",
+        "natures_spirit:brown_kaolin_stairs",
+        "natures_spirit:red_kaolin_stairs",
+        "natures_spirit:orange_kaolin_stairs",
+        "natures_spirit:yellow_kaolin_stairs",
+        "natures_spirit:lime_kaolin_stairs",
+        "natures_spirit:green_kaolin_stairs",
+        "natures_spirit:cyan_kaolin_stairs",
+        "natures_spirit:light_blue_kaolin_stairs",
+        "natures_spirit:blue_kaolin_stairs",
+        "natures_spirit:purple_kaolin_stairs",
+        "natures_spirit:magenta_kaolin_stairs",
+        "natures_spirit:pink_kaolin_stairs"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin Slabs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin_slab",
+        "natures_spirit:white_kaolin_slab",
+        "natures_spirit:light_gray_kaolin_slab",
+        "natures_spirit:gray_kaolin_slab",
+        "natures_spirit:black_kaolin_slab",
+        "natures_spirit:brown_kaolin_slab",
+        "natures_spirit:red_kaolin_slab",
+        "natures_spirit:orange_kaolin_slab",
+        "natures_spirit:yellow_kaolin_slab",
+        "natures_spirit:lime_kaolin_slab",
+        "natures_spirit:green_kaolin_slab",
+        "natures_spirit:cyan_kaolin_slab",
+        "natures_spirit:light_blue_kaolin_slab",
+        "natures_spirit:blue_kaolin_slab",
+        "natures_spirit:purple_kaolin_slab",
+        "natures_spirit:magenta_kaolin_slab",
+        "natures_spirit:pink_kaolin_slab"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin Bricks",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin_bricks",
+        "natures_spirit:white_kaolin_bricks",
+        "natures_spirit:light_gray_kaolin_bricks",
+        "natures_spirit:gray_kaolin_bricks",
+        "natures_spirit:black_kaolin_bricks",
+        "natures_spirit:brown_kaolin_bricks",
+        "natures_spirit:red_kaolin_bricks",
+        "natures_spirit:orange_kaolin_bricks",
+        "natures_spirit:yellow_kaolin_bricks",
+        "natures_spirit:lime_kaolin_bricks",
+        "natures_spirit:green_kaolin_bricks",
+        "natures_spirit:cyan_kaolin_bricks",
+        "natures_spirit:light_blue_kaolin_bricks",
+        "natures_spirit:blue_kaolin_bricks",
+        "natures_spirit:purple_kaolin_bricks",
+        "natures_spirit:magenta_kaolin_bricks",
+        "natures_spirit:pink_kaolin_bricks"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin Brick Stairs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin_brick_stairs",
+        "natures_spirit:white_kaolin_brick_stairs",
+        "natures_spirit:light_gray_kaolin_brick_stairs",
+        "natures_spirit:gray_kaolin_brick_stairs",
+        "natures_spirit:black_kaolin_brick_stairs",
+        "natures_spirit:brown_kaolin_brick_stairs",
+        "natures_spirit:red_kaolin_brick_stairs",
+        "natures_spirit:orange_kaolin_brick_stairs",
+        "natures_spirit:yellow_kaolin_brick_stairs",
+        "natures_spirit:lime_kaolin_brick_stairs",
+        "natures_spirit:green_kaolin_brick_stairs",
+        "natures_spirit:cyan_kaolin_brick_stairs",
+        "natures_spirit:light_blue_kaolin_brick_stairs",
+        "natures_spirit:blue_kaolin_brick_stairs",
+        "natures_spirit:purple_kaolin_brick_stairs",
+        "natures_spirit:magenta_kaolin_brick_stairs",
+        "natures_spirit:pink_kaolin_brick_stairs"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Kaolin Brick Slabs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:kaolin_brick_slab",
+        "natures_spirit:white_kaolin_brick_slab",
+        "natures_spirit:light_gray_kaolin_brick_slab",
+        "natures_spirit:gray_kaolin_brick_slab",
+        "natures_spirit:black_kaolin_brick_slab",
+        "natures_spirit:brown_kaolin_brick_slab",
+        "natures_spirit:red_kaolin_brick_slab",
+        "natures_spirit:orange_kaolin_brick_slab",
+        "natures_spirit:yellow_kaolin_brick_slab",
+        "natures_spirit:lime_kaolin_brick_slab",
+        "natures_spirit:green_kaolin_brick_slab",
+        "natures_spirit:cyan_kaolin_brick_slab",
+        "natures_spirit:light_blue_kaolin_brick_slab",
+        "natures_spirit:blue_kaolin_brick_slab",
+        "natures_spirit:purple_kaolin_brick_slab",
+        "natures_spirit:magenta_kaolin_brick_slab",
+        "natures_spirit:pink_kaolin_brick_slab"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Chalk",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:white_chalk",
+        "natures_spirit:light_gray_chalk",
+        "natures_spirit:gray_chalk",
+        "natures_spirit:black_chalk",
+        "natures_spirit:brown_chalk",
+        "natures_spirit:red_chalk",
+        "natures_spirit:orange_chalk",
+        "natures_spirit:yellow_chalk",
+        "natures_spirit:lime_chalk",
+        "natures_spirit:green_chalk",
+        "natures_spirit:cyan_chalk",
+        "natures_spirit:light_blue_chalk",
+        "natures_spirit:blue_chalk",
+        "natures_spirit:purple_chalk",
+        "natures_spirit:magenta_chalk",
+        "natures_spirit:pink_chalk"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Chalk Stairs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:white_chalk_stairs",
+        "natures_spirit:light_gray_chalk_stairs",
+        "natures_spirit:gray_chalk_stairs",
+        "natures_spirit:black_chalk_stairs",
+        "natures_spirit:brown_chalk_stairs",
+        "natures_spirit:red_chalk_stairs",
+        "natures_spirit:orange_chalk_stairs",
+        "natures_spirit:yellow_chalk_stairs",
+        "natures_spirit:lime_chalk_stairs",
+        "natures_spirit:green_chalk_stairs",
+        "natures_spirit:cyan_chalk_stairs",
+        "natures_spirit:light_blue_chalk_stairs",
+        "natures_spirit:blue_chalk_stairs",
+        "natures_spirit:purple_chalk_stairs",
+        "natures_spirit:magenta_chalk_stairs",
+        "natures_spirit:pink_chalk_stairs"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Chalk Slabs",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:white_chalk_slab",
+        "natures_spirit:light_gray_chalk_slab",
+        "natures_spirit:gray_chalk_slab",
+        "natures_spirit:black_chalk_slab",
+        "natures_spirit:brown_chalk_slab",
+        "natures_spirit:red_chalk_slab",
+        "natures_spirit:orange_chalk_slab",
+        "natures_spirit:yellow_chalk_slab",
+        "natures_spirit:lime_chalk_slab",
+        "natures_spirit:green_chalk_slab",
+        "natures_spirit:cyan_chalk_slab",
+        "natures_spirit:light_blue_chalk_slab",
+        "natures_spirit:blue_chalk_slab",
+        "natures_spirit:purple_chalk_slab",
+        "natures_spirit:magenta_chalk_slab",
+        "natures_spirit:pink_chalk_slab"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Paper Lanterns",
+      "tabId": "minecraft:colored_blocks",
+      "equivalentItems": [
+        "natures_spirit:paper_lantern",
+        "natures_spirit:white_paper_lantern",
+        "natures_spirit:light_gray_paper_lantern",
+        "natures_spirit:gray_paper_lantern",
+        "natures_spirit:black_paper_lantern",
+        "natures_spirit:brown_paper_lantern",
+        "natures_spirit:red_paper_lantern",
+        "natures_spirit:orange_paper_lantern",
+        "natures_spirit:yellow_paper_lantern",
+        "natures_spirit:lime_paper_lantern",
+        "natures_spirit:green_paper_lantern",
+        "natures_spirit:cyan_paper_lantern",
+        "natures_spirit:light_blue_paper_lantern",
+        "natures_spirit:blue_paper_lantern",
+        "natures_spirit:purple_paper_lantern",
+        "natures_spirit:magenta_paper_lantern",
+        "natures_spirit:pink_paper_lantern"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Creature Buckets",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [
+        "spawn:coastal_crab_bucket",
+        "spawn:seahorse_bucket",
+        "spawn:tuna_egg_bucket",
+        "spawn:baby_sunfish_bucket",
+        "spawn:pilot_fish_bucket",
+        "spawn:blenny_bucket",
+        "spawn:herring_bucket",
+        "spawn:bluefish_bucket",
+        "spawn:angler_fish_bucket"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Buckets",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [
+        "dimensional_tears:dimensional_tears_bucket",
+        "minecraft:milk_bucket",
+        "minecraft:powder_snow_bucket",
+        "minecraft:lava_bucket",
+        "minecraft:water_bucket",
+        "minecraft:bucket"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Mattresses",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [
+        "tnts_harder_beds:white_mattress",
+        "tnts_harder_beds:light_gray_mattress",
+        "tnts_harder_beds:gray_mattress",
+        "tnts_harder_beds:black_mattress",
+        "tnts_harder_beds:brown_mattress",
+        "tnts_harder_beds:red_mattress",
+        "tnts_harder_beds:orange_mattress",
+        "tnts_harder_beds:yellow_mattress",
+        "tnts_harder_beds:lime_mattress",
+        "tnts_harder_beds:cyan_mattress",
+        "tnts_harder_beds:light_blue_mattress",
+        "tnts_harder_beds:blue_mattress",
+        "tnts_harder_beds:purple_mattress",
+        "tnts_harder_beds:magenta_mattress",
+        "tnts_harder_beds:green_mattress",
+        "tnts_harder_beds:pink_mattress"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Ender Eyes",
+      "tabId": "minecraft:ingredients",
+      "equivalentItems": [
+        "minecraft:ender_eye",
+        "epfragments73:ruined_eye",
+        "epfragments73:golden_eye",
+        "epfragments73:ancient_eye",
+        "epfragments73:dark_eye",
+        "epfragments73:withered_eye",
+        "epfragments73:gusty_eye",
+        "epfragments73:wealthy_eye",
+        "epfragments73:sandy_eye"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Ender Eyes",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [
+        "minecraft:ender_eye",
+        "epfragments73:ruined_eye",
+        "epfragments73:golden_eye",
+        "epfragments73:ancient_eye",
+        "epfragments73:dark_eye",
+        "epfragments73:withered_eye",
+        "epfragments73:gusty_eye",
+        "epfragments73:wealthy_eye",
+        "epfragments73:sandy_eye"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Longswords",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "longsword"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Knives",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [],
+      "containedItems": [
+        "dagger",
+        "knife"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Clams",
+      "tabId": "minecraft:natural_blocks",
+      "equivalentItems": [],
+      "containedItems": [
+        "clam_case"
+      ],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Arrows",
+      "tabId": "minecraft:combat",
+      "equivalentItems": [
+        "minecraft:arrow",
+        "natures_spirit:cheese_arrow",
+        "fletching-expanded:iron_arrow",
+        "fletching-expanded:frost_arrow",
+        "fletching-expanded:flame_arrow",
+        "minecraft:spectral_arrow",
+        "fletching-expanded:amethyst_arrow",
+        "fletching-expanded:echo_arrow",
+        "fletching-expanded:slime_arrow",
+        "fletching-expanded:phantom_arrow",
+        "fletching-expanded:homing_arrow"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    },
+    {
+      "groupName": "Gliders",
+      "tabId": "minecraft:tools_and_utilities",
+      "equivalentItems": [
+        "wan_ancient_beasts:hang_glider",
+        "wan_ancient_beasts:white_hang_glider",
+        "wan_ancient_beasts:light_gray_hang_glider",
+        "wan_ancient_beasts:gray_hang_glider",
+        "wan_ancient_beasts:black_hang_glider",
+        "wan_ancient_beasts:brown_hang_glider",
+        "wan_ancient_beasts:red_hang_glider",
+        "wan_ancient_beasts:orange_hang_glider",
+        "wan_ancient_beasts:yellow_hang_glider",
+        "wan_ancient_beasts:lime_hang_glider",
+        "wan_ancient_beasts:green_hang_glider",
+        "wan_ancient_beasts:light_blue_hang_glider",
+        "wan_ancient_beasts:cyan_hang_glider",
+        "wan_ancient_beasts:blue_hang_glider",
+        "wan_ancient_beasts:purple_hang_glider",
+        "wan_ancient_beasts:magenta_hang_glider",
+        "wan_ancient_beasts:pink_hang_glider"
+      ],
+      "containedItems": [],
+      "nonContainedItems": []
+    }
+  ]
+}

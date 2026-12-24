@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "tabs": {},
+  "deleted_advancements": {},
+  "derived_presentation": {
+    "betterdeserttemples:root": {
+      "title": "YUNG\u0027s Better Desert Temples",
+      "icon": "minecraft:chiseled_sandstone",
+      "background": "minecraft:textures/block/sandstone.png"
+    },
+    "betterdungeons:root": {
+      "title": "YUNG\u0027s Better Dungeons",
+      "icon": "minecraft:mossy_stone_bricks",
+      "background": "minecraft:textures/block/stone_bricks.png"
+    },
+    "eclipticseasons:main/base": {
+      "title": "Ecliptic Seasons",
+      "icon": "eclipticseasons:calendar",
+      "background": "minecraft:textures/block/bricks.png"
+    },
+    "farmersdelight:main/root": {
+      "title": "Farmer\u0027s Delight",
+      "icon": "farmersdelight:cooking_pot",
+      "background": "minecraft:textures/block/bricks.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:story/root": {
+      "title": "Minecraft",
+      "icon": "minecraft:grass_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "ancestral:root": {
+      "title": "Ancestral",
+      "icon": "ancestral:ancient_mask",
+      "background": "ancestral:textures/block/ashen_bricks.png"
+    },
+    "netherdepthsupgrade:main/root": {
+      "title": "Nether Depths Upgrade",
+      "icon": "netherdepthsupgrade:soulsucker",
+      "background": "netherdepthsupgrade:textures/block/lava.png"
+    },
+    "netherdescent:root": {
+      "title": "Nether Descent",
+      "icon": "netherdescent:embur_lily",
+      "background": "netherdescent:textures/block/blue_netherrack.png"
+    },
+    "wan_ancient_beasts:beasts/root": {
+      "title": "Wan\u0027s Ancient Beasts",
+      "icon": "wan_ancient_beasts:eater_egg",
+      "background": "wan_ancient_beasts:textures/gui/advancements/backgrounds/beasts.png"
+    },
+    "ends_delight:root": {
+      "title": "End\u0027s Delight",
+      "icon": "ends_delight:bubble_tea",
+      "background": "minecraft:textures/block/end_stone_bricks.png"
+    }
+  }
+}

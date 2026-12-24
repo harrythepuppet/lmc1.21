@@ -1,0 +1,17 @@
+#Top speed reached with the sail alone, as a fraction of the boat's max rowing speed
+#on the same surface (water, ice, ...). 0.5 = half of rowing speed.
+#When you row while the sail is up, the sail's push is added on top of rowing.
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+maxSpeed = 0.5
+#Seconds for the sail to build up from no push to full push after it is raised.
+#0 = full push immediately (the boat still needs a moment to reach top speed).
+# Default: 5.0
+# Range: 0.0 ~ 120.0
+accelerationSeconds = 5.0
+#How fast (degrees per second) the push direction turns toward where you are looking.
+# Default: 30.0
+# Range: 1.0 ~ 3600.0
+turnSpeed = 30.0
+#Show the 'Press [key] to Set Sail' hint when boarding, and 'Sail raised' / 'Sail lowered' above the hotbar.
+showMessages = true

@@ -1,0 +1,66 @@
+# Luxium Embeddium Bridge - config
+# Every feature of the bridge can be switched here. true = on, false = off.
+# Keys marked [restart] are read once at game start. The rest are re-read while the game runs (about every 2 seconds).
+
+[core]
+# Master switch for the bridge's Luxium hooks. false turns off every [luxium] group below. [restart]
+enabled = true
+
+[luxium]
+# Which groups of Luxium's Sodium-side hooks run on top of Embeddium. [restart]
+# Turning a group off disables the Luxium features that depend on it, but can help if one of them crashes.
+# Luxium's terrain shader replacement (sky light, sun shadows on terrain, block-light test, NeoGpuVanilla receivers).
+terrainShaders = true
+# Luxium's experimental water (custom water pass, fluid material tagging, reflection water).
+water = true
+# NeoGpuVanilla cutout depth prepass.
+cutoutPrepass = true
+# Per-section hooks used by NeoFlood RTX / exposed-face tracking.
+sectionHooks = true
+# Invalidate sky shadows when Embeddium reloads its renderer.
+skyShadowReload = true
+# Note: three Luxium hooks have no Embeddium equivalent and are always off:
+#   plant-wave vertex encoding (grass/leaf waving), per-view draw batch cache, native cloud shadow caster.
+
+[shaders]
+# Translate Luxium's Sodium 0.8 terrain shaders to Embeddium's vertex format. [restart]
+# If false, Embeddium's own terrain shader is used and Luxium terrain lighting is not visible.
+translateTerrainShaders = true
+
+[spectrafx]
+# Stop SpectraFX from drawing into Luxium's shadow-capture passes (Luxium re-renders the level for some shadow modes).
+skipInLuxiumShadowPasses = true
+# Hide SpectraFX sun rays while Luxium's sky god rays are on, so you do not get two sets of rays. (guess at the best default)
+hideSunRaysWhenLuxiumGodRays = true
+# Turn SpectraFX "No Shading" off while Luxium sun/moon sky light is on. Off by default: both can run, the look is up to you.
+hideNoShadingWhenLuxiumSkyLight = false
+# Hard switches for each SpectraFX effect. false forces the effect off, whatever SpectraFX's own menu says.
+rimLight = true
+coloredLight = true
+sunRays = true
+noShading = true
+
+[aquafx]
+# Stop AquaFX from drawing into Luxium's shadow-capture passes.
+skipInLuxiumShadowPasses = true
+# Hide AquaFX sun glints while Luxium water is on (Luxium water has its own sun highlights). (guess)
+hideGlintsWhenLuxiumWater = true
+# Hide AquaFX celestial reflections while Luxium water is on (Luxium water has its own reflections/SSR). (guess)
+hideReflectionsWhenLuxiumWater = true
+# Hide AquaFX animated waves while Luxium water is on.
+hideWavesWhenLuxiumWater = false
+# Hide AquaFX caustics while Luxium water is on.
+hideCausticsWhenLuxiumWater = false
+# Hard switches for each AquaFX effect. false forces the effect off.
+shoreFoam = true
+wakes = true
+waves = true
+glints = true
+caustics = true
+reflections = true
+
+[distanthorizons]
+# Distant Horizons clouds: "on" forces DH LOD clouds on, "off" forces them off, "dh" leaves DH's own setting alone.
+clouds = "on"
+# Skip DH LOD rendering inside Luxium's shadow-capture passes (saves time, avoids LODs in Luxium shadow maps).
+skipLodsInLuxiumShadowPasses = true
